@@ -2,7 +2,10 @@
 
 Excel Gantt Chart Tools / Excel 甘特圖與專案管理追蹤工具
 
-## 推薦版本：`DateChart2_v2.0_NoVBA.xlsx`（無 VBA 新改寫版）
+## 推薦版本（無 VBA 新改寫版）
+
+- **主檔案**：[`DateChart2_v2.0_NoVBA.xlsx`](DateChart2_v2.0_NoVBA.xlsx)（7 個工作表／0 VBA）
+- **說明簡報**：[`DateChart2_v2.0_NoVBA.pptx`](DateChart2_v2.0_NoVBA.pptx)（16:9 新版簡報，含實機畫面與功能對照）
 
 完全移除 VBA 巨集、`UserForm`、ActiveX 控制項與個人憑證，改採 **100% 純 Excel 公式**、條件式格式、資料驗證、原生欄位群組與內建圖表重寫。免開啟巨集權限、無安全性警告，支援 Windows Excel、Mac Excel、Excel 網頁版、Google 試算表與 LibreOffice Calc。
 
@@ -27,13 +30,28 @@ Excel Gantt Chart Tools / Excel 甘特圖與專案管理追蹤工具
 
 ---
 
-## 舊版（含 VBA 巨集）
+## 目錄結構
 
-- `DateChart2_v1.4.1.14.xlsm` / `DateChart2_v1.4.1.13.xlsm` / `DateChart2_v1.4.1.13.xls`
-- `DateChart2.ppt`：舊版說明簡報
-- `example/`：實際專案範例檔
+```text
+DateChart/
+├── DateChart2_v2.0_NoVBA.xlsx      # 最新無 VBA 完整版 Excel（推薦使用）
+├── DateChart2_v2.0_NoVBA.pptx      # 最新無 VBA 使用說明簡報（10 頁）
+├── README.md                       # 專案說明文件
+├── archive/                        # 舊版 VBA 檔案歸檔區
+│   ├── DateChart2_v1.4.1.14.xlsm
+│   ├── DateChart2_v1.4.1.13.xlsm
+│   ├── DateChart2_v1.4.1.13.xls
+│   ├── DateChart2.ppt              # 舊版說明簡報
+│   ├── password.txt                # 舊版 VBA 專案密碼
+│   └── 使用憑證DERX509匯出.cer      # 舊版巨集簽章憑證
+└── example/
+    └── 待結帳購物車算算上雲2025Q2.xlsm  # 舊版實際專案範例
+```
 
-注意事項：
+## 舊版歸檔說明（`archive/`）
 
-- 舊版因使用巨集功能，需要啟用巨集權限才可以使用。
-- 舊版內含個人憑證，需要加入信任以提供運作；不建議不檢查憑證。
+舊版含巨集檔案已統一移至 [`archive/`](archive/) 目錄保存：
+
+- 因使用 VBA 巨集功能，需啟用巨集權限才能執行。
+- 內含個人憑證（`使用憑證DERX509匯出.cer`），需加入信任以提供運作；不建議不檢查憑證。
+- 新專案建議直接使用根目錄的 [`DateChart2_v2.0_NoVBA.xlsx`](DateChart2_v2.0_NoVBA.xlsx)。
